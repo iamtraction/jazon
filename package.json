@@ -1,0 +1,39 @@
+{
+    "name": "json9",
+    "version": "1.0.0",
+    "description": "A simple collection of JSON utilities for every project.",
+    "type": "module",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "build": "tsc",
+        "lint": "eslint src",
+        "test": "jest --coverage",
+        "typecheck": "tsc --noEmit"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/iamtraction/json9.git"
+    },
+    "keywords": [
+        "json",
+        "utilities",
+        "utils",
+        "tools",
+        "toolkit",
+        "object"
+    ],
+    "author": "iamtraction",
+    "license": "MIT",
+    "devDependencies": {
+        "@babel/preset-env": "^7.28.0",
+        "@babel/preset-typescript": "^7.27.1",
+        "@eslint/js": "^9.31.0",
+        "@types/jest": "^30.0.0",
+        "babel-jest": "^30.0.4",
+        "eslint": "^9.31.0",
+        "jest": "^30.0.4",
+        "typescript": "^5.8.3",
+        "typescript-eslint": "^8.36.0"
+    }
+}
