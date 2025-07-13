@@ -1,0 +1,12 @@
+/.github
+/coverage
+/src
+/test
+/.eslintignore
+/eslint.config.mjs
+/babel.config.mjs
+/jest.config.js
+/tsconfig.json
+/package-lock.json
+/yarn-error.log
+/yarn.lock
