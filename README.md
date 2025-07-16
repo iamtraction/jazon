@@ -1,11 +1,11 @@
-# json9
+# jazon
 
 A simple collection of JSON utilities for every project.
 
 ## Installation
 
 ```bash
-npm install json9
+npm install jazon
 ```
 
 ## Usage
@@ -14,7 +14,7 @@ npm install json9
 import {
   parse, stringify, validate, pretty, minify, clone,
   equals, get, set, flatten, unflatten, merge
-} from 'json9';
+} from 'jazon';
 
 // Parse with fallback
 const obj = parse('{a:1}', { fallback: { b: 2 } }); // { b: 2 }
